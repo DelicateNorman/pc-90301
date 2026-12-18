@@ -1,0 +1,6 @@
+Exact exponential and copy-count inequalities: pass
+Exact qutrit grid: feasible 46300 including tight 1308 ; excluded diagonal triples 120
+Direct product twirls: 16 two-site tests and 2 flat extremes
+Choi marginals, PPT and realignment: pass; C5 witness and sign control: pass
+625-node Gaussian moments: signal 0.360000 vs missing transpose 0.000000; mass2 20.000000
+Werner test: 12 projectors, EB boundary, interior and 2-EB endpoint
